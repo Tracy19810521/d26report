@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>进出口二十六部 · 2026年1–7月深度分析 Q1 / Q2 回顾 & H2 工作方向</title>
+<style>
+  :root {
+    --navy: #0d2137;
+    --blue: #1a5fa8;
+    --lblue: #e8f2fc;
+    --teal: #0d7a5a;
+    --lteal: #d0f0e4;
+    --amber: #b06010;
+    --lamber: #fef0d8;
+    --red: #b83030;
+    --lred: #fde8e8;
+    --purple: #5040b0;
+    --lpurp: #eceafe;
+    --lgray: #f5f5f3;
+    --mgray: #888;
+    --dgray: #333;
+    --rule: #ddd;
+    --white: #fff;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    line-height: 1.65;
+    color: var(--dgray);
+    background: #f9f9f7;
+  }
+
+  /* ── Top header ── */
+  .site-header {
+    background: var(--navy);
+    padding: 10px 0 8px;
+    text-align: center;
+    font-size: 11px;
+    color: rgba(255,255,255,0.45);
+    letter-spacing: .08em;
+  }
+
+  /* ── Hero ── */
+  .hero {
+    background: var(--navy);
+    padding: 48px 5% 42px;
+    border-bottom: 3px solid var(--blue);
+  }
+  .hero h1 {
+    font-size: clamp(22px, 4vw, 32px);
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.25;
+    margin-bottom: 10px;
+  }
+  .hero h2 {
+    font-size: clamp(13px, 2vw, 16px);
+    font-weight: 400;
+    color: rgba(255,255,255,0.65);
+    margin-bottom: 24px;
+  }
+  .hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 28px;
+  }
+  .hero-meta-item { color: rgba(255,255,255,0.55); font-size: 13px; }
+  .hero-meta-item strong { color: #fff; font-weight: 600; margin-left: 4px; }
+  .hero-per-capita {
+    display: inline-block;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-size: 14px;
+    color: rgba(255,255,255,0.75);
+  }
+  .hero-per-capita strong { color: #fff; font-size: 22px; font-weight: 700; margin: 0 4px; }
+
+  /* ── Container ── */
+  .container { max-width: 980px; margin: 0 auto; padding: 0 5%; }
+
+  /* ── Section ── */
+  section { padding: 42px 5%; border-bottom: 1px solid var(--rule); }
+  section:last-child { border-bottom: none; }
+  section:nth-child(odd) { background: #fff; }
+  section:nth-child(even) { background: var(--lgray); }
+
+  /* ── Section header ── */
+  .section-label {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--blue);
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    background: var(--lblue);
+    padding: 3px 10px;
+    border-radius: 3px;
+    margin-bottom: 10px;
+  }
+  .section-num {
+    font-size: 42px;
+    font-weight: 900;
+    color: var(--rule);
+    line-height: 1;
+    margin-bottom: -6px;
+  }
+  h2.section-title {
+    font-size: clamp(18px, 3vw, 24px);
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--navy);
+  }
+  h3.sub-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 22px 0 10px;
+    padding-left: 10px;
+    border-left: 3px solid var(--blue);
+  }
+
+  /* ── KPI cards ── */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  @media(max-width:700px){ .kpi-grid { grid-template-columns: repeat(2,1fr); } }
+  .kpi-card {
+    background: #fff;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    padding: 14px 16px 12px;
+  }
+  .kpi-card.navy { background: var(--navy); border-color: var(--navy); }
+  .kpi-card .kl { font-size: 11px; color: var(--mgray); margin-bottom: 4px; }
+  .kpi-card.navy .kl { color: rgba(255,255,255,0.5); }
+  .kpi-card .kv { font-size: 26px; font-weight: 700; color: var(--navy); line-height: 1.15; }
+  .kpi-card.navy .kv { color: #fff; }
+  .kpi-card .ks { font-size: 11.5px; margin-top: 4px; color: var(--mgray); }
+  .kpi-card .ks.up { color: var(--teal); }
+  .kpi-card .ks.dn { color: var(--red); }
+  .kpi-card .ks.wn { color: var(--amber); }
+  .kpi-card .ks.pp { color: var(--purple); }
+  .kpi-card .ks.bl { color: var(--blue); }
+
+  /* ── Summary box ── */
+  .summary-box {
+    background: var(--lblue);
+    border-left: 4px solid var(--blue);
+    border-radius: 0 6px 6px 0;
+    padding: 14px 18px;
+    margin: 16px 0;
+    font-size: 13.5px;
+    line-height: 1.7;
+    color: var(--dgray);
+  }
+  .summary-box strong { color: var(--navy); }
+
+  .alert-box {
+    border-left: 4px solid;
+    border-radius: 0 6px 6px 0;
+    padding: 12px 16px;
+    margin: 12px 0;
+    font-size: 13px;
+    line-height: 1.65;
+  }
+  .alert-box.red { border-color: var(--red); background: var(--lred); }
+  .alert-box.amber { border-color: var(--amber); background: var(--lamber); }
+  .alert-box.teal { border-color: var(--teal); background: var(--lteal); }
+  .alert-box.blue { border-color: var(--blue); background: var(--lblue); }
+  .alert-box .alert-title { font-weight: 700; margin-bottom: 4px; }
+  .alert-box.red .alert-title { color: var(--red); }
+  .alert-box.amber .alert-title { color: var(--amber); }
+  .alert-box.teal .alert-title { color: var(--teal); }
+  .alert-box.blue .alert-title { color: var(--blue); }
+
+  /* ── Tables ── */
+  .tbl-wrap { overflow-x: auto; margin: 12px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th {
+    background: var(--navy);
+    color: #fff;
+    padding: 8px 10px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 12px;
+  }
+  td { padding: 7px 10px; border-bottom: 1px solid #eee; }
+  tr:nth-child(even) td { background: var(--lgray); }
+  tr.subtotal td { background: var(--lblue); font-weight: 700; }
+  tr.total td { background: var(--navy); color: #fff; font-weight: 700; }
+  tr.grp td { background: var(--lblue); color: var(--blue); font-weight: 700; font-size: 12px; padding: 5px 10px; }
+  td.up { color: var(--teal); font-weight: 600; }
+  td.dn { color: var(--red); font-weight: 600; }
+  td.wn { color: var(--amber); font-weight: 600; }
+  td.pp { color: var(--purple); font-weight: 600; }
+  td.star { color: var(--teal); font-weight: 700; }
+
+  /* ── Progress bars ── */
+  .prog-list { display: flex; flex-direction: column; gap: 10px; margin: 14px 0; }
+  .prog-item { }
+  .prog-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 4px; }
+  .prog-label { font-size: 13px; color: var(--dgray); }
+  .prog-val { font-size: 12px; color: var(--mgray); }
+  .prog-track { height: 8px; background: #e8e8e8; border-radius: 4px; overflow: hidden; }
+  .prog-fill { height: 8px; border-radius: 4px; transition: width .6s ease; }
+
+  /* ── Per capita section ── */
+  .percap-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 16px 0;
+  }
+  @media(max-width:600px){ .percap-grid { grid-template-columns:1fr; } }
+  .percap-card {
+    background: #fff;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    padding: 16px;
+  }
+  .percap-big { font-size: 36px; font-weight: 800; color: var(--navy); line-height: 1.1; }
+  .percap-label { font-size: 12px; color: var(--mgray); margin-top: 2px; }
+  .percap-sub { font-size: 12px; color: var(--mgray); margin-top: 6px; }
+
+  /* ── Monthly per capita table ── */
+  .percap-label-section { font-size: 13px; font-weight: 700; color: var(--navy); margin: 18px 0 8px; }
+
+  /* ── H2 direction cards ── */
+  .h2-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin: 16px 0;
+  }
+  @media(max-width:700px){ .h2-grid { grid-template-columns:1fr; } }
+  .h2-card {
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .h2-card-hd {
+    padding: 10px 14px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .h2-card-num {
+    width: 22px; height: 22px;
+    background: rgba(255,255,255,0.25);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 11px; font-weight: 800; flex-shrink: 0;
+  }
+  .h2-card-body {
+    padding: 12px 14px;
+    background: #fff;
+    font-size: 12.5px;
+    line-height: 1.65;
+    color: var(--dgray);
+  }
+  .h2-card-body li { margin-left: 14px; margin-bottom: 3px; }
+
+  /* ── Risk / conclusion ── */
+  .risk-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 16px 0;
+  }
+  @media(max-width:600px){ .risk-grid { grid-template-columns:1fr; } }
+  .risk-block { }
+  .risk-block h4 {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .risk-item {
+    font-size: 13px;
+    padding: 8px 12px;
+    border-left: 3px solid var(--red);
+    background: var(--lred);
+    border-radius: 0 4px 4px 0;
+    margin-bottom: 8px;
+    line-height: 1.6;
+  }
+  .pos-item {
+    font-size: 13px;
+    padding: 8px 12px;
+    border-left: 3px solid var(--teal);
+    background: var(--lteal);
+    border-radius: 0 4px 4px 0;
+    margin-bottom: 8px;
+    line-height: 1.6;
+  }
+  .risk-item strong, .pos-item strong { display: block; font-weight: 700; margin-bottom: 2px; }
+
+  /* ── Footer ── */
+  .page-footer {
+    background: var(--navy);
+    color: rgba(255,255,255,0.45);
+    font-size: 11px;
+    text-align: center;
+    padding: 18px 5%;
+    line-height: 1.8;
+  }
+
+  /* ── Responsive nav anchors ── */
+  .toc {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 0;
+  }
+  .toc a {
+    font-size: 12px;
+    color: rgba(255,255,255,0.6);
+    text-decoration: none;
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 4px 10px;
+    border-radius: 20px;
+    transition: all .2s;
+  }
+  .toc a:hover { background: rgba(255,255,255,0.15); color: #fff; }
+
+  /* badge */
+  .badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 3px;
+    margin-left: 4px;
+  }
+  .badge-up { background: var(--lteal); color: var(--teal); }
+  .badge-dn { background: var(--lred); color: var(--red); }
+  .badge-wn { background: var(--lamber); color: var(--amber); }
+  .badge-pp { background: var(--lpurp); color: var(--purple); }
+  .badge-bl { background: var(--lblue); color: var(--blue); }
+  .badge-star { background: #fff3c4; color: #7a6000; }
+</style>
+</head>
+<body>
+
+<div class="site-header">狮丹努进出口第一分公司 · 内部管理分析</div>
+
+<!-- ══ HERO ══════════════════════════════════════════════════════════════ -->
+<div class="hero">
+  <div class="container">
+    <h1>进出口二十六部 · 2026年1–7月深度分析<br>Q1 / Q2 回顾 &amp; H2 工作方向</h1>
+    <h2>数据截至 <strong style="color:#fff">2026年7月（维度总表0326版）</strong></h2>
+    <div class="hero-meta">
+      <div class="hero-meta-item">全年销售目标 <strong>8,680万元</strong></div>
+      <div class="hero-meta-item">内部创汇目标 <strong>1,240万美元</strong></div>
+      <div class="hero-meta-item">团队规模 <strong>11.5人</strong></div>
+    </div>
+    <div class="hero-per-capita">
+      全年人均创汇目标 ·<strong>107.8</strong>万美/人
+    </div>
+    <div class="toc">
+      <a href="#s01">01 核心数据总览</a>
+      <a href="#s02">02 人均创汇分析</a>
+      <a href="#s03">03 客户维度拆解</a>
+      <a href="#s04">04 内部目标下单进度</a>
+      <a href="#s05">05 H2目标缺口</a>
+      <a href="#s06">06 H2工作方向</a>
+      <a href="#s07">07 风险与综合结论</a>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 01 核心数据总览 ══════════════════════════════════════════════════ -->
+<section id="s01">
+  <div class="container">
+    <div class="section-num">01</div>
+    <h2 class="section-title">1–7月核心数据总览</h2>
+
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kl">Q1 创汇（万美）</div>
+        <div class="kv">223.7</div>
+        <div class="ks wn">25年同期约239 &nbsp;−6.4%</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kl">Q2 创汇（万美）</div>
+        <div class="kv">545.2</div>
+        <div class="ks up">25年同期约184 &nbsp;<strong>+196%</strong> 爆发</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kl">7月 创汇（万美）</div>
+        <div class="kv">122.2</div>
+        <div class="ks up">25年同期92.7 &nbsp;<strong>+31.9%</strong></div>
+      </div>
+      <div class="kpi-card navy">
+        <div class="kl">1–7月累计创汇</div>
+        <div class="kv">891</div>
+        <div class="ks up" style="color:rgba(255,255,255,.7)">内部目标进度 <strong style="color:#fff">71.9%</strong></div>
+      </div>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kl">Q1 销售（万元）</div>
+        <div class="kv">1,526</div>
+        <div class="ks wn">25年同期约1,700 &nbsp;−10.2%</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kl">Q2 销售（万元）</div>
+        <div class="kv">3,846</div>
+        <div class="ks up">25年同期约1,868 &nbsp;<strong>+106%</strong></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kl">7月 销售（万元）</div>
+        <div class="kv">840.8</div>
+        <div class="ks up">25年同期655 &nbsp;<strong>+28.4%</strong></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kl">1–7月累计销售</div>
+        <div class="kv">6,212</div>
+        <div class="ks bl">全年目标进度 <strong>71.6%</strong></div>
+      </div>
+    </div>
+
+    <div class="summary-box">
+      <strong>整体判断：</strong>Q2实现同比+196%的爆发式增长（25年同期约184万$，26年545万$），是26部2026年最重要的结构性转变，主要由 <strong>OSTIN WOC宁乐工厂集中出运</strong>及<strong>MOC/KIDS秋冬款高峰</strong>驱动。1–7月累计进度71.9%，<strong>领先自然进度13.5个百分点</strong>（实际71.9% vs 应有58.3%），全部门当前处于全楼最优达成状态之一。H2还需349万$，挑战可控，但FUNDAY工厂断档和新客TVOE/CRG的启动质量是关键变量。
+    </div>
+
+    <h3 class="sub-title">月度创汇明细（2026 vs 2025）</h3>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>月份</th><th>本月创汇</th><th>25年同期</th><th>创汇同比</th><th>本月销售（元）</th><th>25年同期</th><th>累计创汇</th><th>累计销售</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1月</td><td>115.7万美</td><td>160.1万美</td><td class="dn">−27.7%</td><td>798.6万</td><td>1,136万</td><td>115.7</td><td>799</td></tr>
+          <tr><td>2月</td><td>50.9万美</td><td>—</td><td>—</td><td>342.4万</td><td>342万</td><td>166.6</td><td>1,141</td></tr>
+          <tr><td>3月</td><td>57.1万美</td><td>45.0万美</td><td class="up">+26.9%</td><td>384.6万</td><td>323万</td><td>223.7</td><td>1,526</td></tr>
+          <tr class="subtotal"><td><strong>Q1小计</strong></td><td><strong>223.7万美</strong></td><td>约239万美</td><td class="wn">−6.4%</td><td><strong>1,526万</strong></td><td>约1,700万</td><td>—</td><td>—</td></tr>
+          <tr><td>4月</td><td>41.7万美</td><td>—</td><td>—</td><td>381.0万</td><td>323万</td><td>265.4</td><td>1,907</td></tr>
+          <tr><td>5月</td><td>265.5万美</td><td>107.2万美</td><td class="up"><strong>+147.6%</strong></td><td>1,827万</td><td>767万</td><td>530.9</td><td>3,734</td></tr>
+          <tr><td>6月</td><td>238.0万美</td><td>79.8万美</td><td class="up"><strong>+198.3%</strong></td><td>1,638万</td><td>566万</td><td>768.9</td><td>5,372</td></tr>
+          <tr class="subtotal"><td><strong>Q2小计</strong></td><td><strong>545.2万美</strong></td><td>约184万美</td><td class="up"><strong>+196%</strong> ⭐</td><td><strong>3,846万</strong></td><td>约1,868万</td><td>—</td><td>—</td></tr>
+          <tr><td><strong>7月</strong></td><td><strong>122.2万美</strong></td><td>92.7万美</td><td class="up">+31.9%</td><td>840.8万</td><td>655万</td><td>891.0</td><td>6,213</td></tr>
+          <tr class="total"><td><strong>1–7月合计</strong></td><td><strong>891万美</strong></td><td>约540万美</td><td class="up" style="color:#7dffc0"><strong>+65.0%</strong></td><td><strong>6,213万</strong></td><td>约4,100万</td><td><strong>891</strong></td><td><strong>6,213</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="alert-box amber">
+      <div class="alert-title">⚠ Q2爆发背后的结构风险</div>
+      Q2的545万$高度集中在5–6月（OSTIN WOC宁乐厂5月300万元+6月60万元，MOC恒豪6月峰值276万元）。7月产值已从Q2峰值骤降，工厂预排显示8月各主力工厂产值为零。若不及时补单，7月已是H2最后一个有自然出运保障的月份，<strong>8月将面临断档风险</strong>。
+    </div>
+  </div>
+</section>
+
+<!-- ══ 02 人均创汇分析 ══════════════════════════════════════════════════ -->
+<section id="s02">
+  <div class="container">
+    <div class="section-num">02</div>
+    <h2 class="section-title">人均创汇分析（二十六部 11.5人）</h2>
+
+    <div style="background:var(--navy);border-radius:10px;padding:22px 24px;margin-bottom:20px;color:#fff">
+      <div style="font-size:12px;color:rgba(255,255,255,.5);margin-bottom:8px">Per Capita FX Performance · 进出口二十六部 · 11.5人</div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center">
+        <div>
+          <div style="font-size:38px;font-weight:800;color:#fff;line-height:1.1">107.8</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:2px">全年目标（万美/人）</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.4);margin-top:2px">1,240万 ÷ 11.5人</div>
+        </div>
+        <div>
+          <div style="font-size:38px;font-weight:800;color:#7dffc0;line-height:1.1">77.5</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:2px">1–7月实际（万美/人）</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.4);margin-top:2px">891万 ÷ 11.5人</div>
+        </div>
+        <div>
+          <div style="font-size:38px;font-weight:800;color:#ffd166;line-height:1.1">71.9%</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:2px">目标完成进度</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.4);margin-top:2px">按7/12月应达58.3%</div>
+        </div>
+        <div>
+          <div style="font-size:38px;font-weight:800;color:#f4a261;line-height:1.1">30.3</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);margin-top:2px">H2需人均完成（万美/人）</div>
+          <div style="font-size:11px;color:rgba(255,255,255,.4);margin-top:2px">349万 ÷ 11.5人</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="alert-box teal">
+      当前进度<strong>领先自然进度13.5个百分点</strong>（实际71.9% vs 应有58.3%）。H2（8–12月）需人均完成30.3万美，月均约6.1万美/人——而1–7月月均已达11.1万美/人，H2完成难度低于H1。2025年全年26部创汇约976万美，人均约65万美（约15人基准），2026年目标107.8万美/人，提升幅度显著，但陈启旦组和KIDS已分别完成83%和100%，整体节奏健康。
+    </div>
+
+    <div class="percap-label-section">月度人均创汇趋势（万美/人，11.5人）</div>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>月份</th><th>26年人均</th><th>25年参考</th><th>差值</th><th>26年当月创汇</th><th>占全年目标</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1月</td><td>10.1</td><td>13.9</td><td class="dn">−3.8</td><td>115.7万美</td><td>9.3%</td></tr>
+          <tr><td>2月</td><td>4.4</td><td>—</td><td>—</td><td>50.9万美</td><td>4.1%</td></tr>
+          <tr><td>3月</td><td>5.0</td><td>3.9</td><td class="up">+1.1</td><td>57.1万美</td><td>4.6%</td></tr>
+          <tr><td>4月</td><td>3.6</td><td>—</td><td>—</td><td>41.7万美</td><td>3.4%</td></tr>
+          <tr><td>5月 ⭐</td><td class="up"><strong>23.1</strong></td><td>9.3</td><td class="up"><strong>+13.8</strong></td><td>265.5万美</td><td>21.4%</td></tr>
+          <tr><td>6月 ⭐</td><td class="up"><strong>20.7</strong></td><td>6.9</td><td class="up"><strong>+13.8</strong></td><td>238.0万美</td><td>19.2%</td></tr>
+          <tr><td>7月</td><td>10.6</td><td>8.1</td><td class="up">+2.6</td><td>122.2万美</td><td>9.9%</td></tr>
+          <tr class="subtotal"><td><strong>1–7月合计</strong></td><td><strong>77.5</strong></td><td>约47</td><td class="up"><strong>+30.5</strong></td><td><strong>891万美</strong></td><td><strong>71.9%</strong></td></tr>
+          <tr><td>H2需完成（8–12月）</td><td class="wn"><strong>30.3</strong></td><td>约40</td><td class="teal">←可低于25年</td><td><strong>349万美</strong></td><td><strong>28.1%</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="alert-box blue">
+      <div class="alert-title">关键节点：2025年9月26部创汇约94万美（11.5人基准≈8.2万美/人）</div>
+      2026年9月若能达到 <strong>100万美（人均~8.7万美/人）</strong>，将占H2剩余目标349万的28.7%。OSTIN秋冬fleece/sherpa款集中出货是9月的核心驱动力。陈启旦组秋冬重款（MOC bonded fleece、KIDS fleece拉链衫）是9月的主要支撑。
+    </div>
+  </div>
+</section>
+
+<!-- ══ 03 客户维度拆解 ════════════════════════════════════════════════ -->
+<section id="s03">
+  <div class="container">
+    <div class="section-num">03</div>
+    <h2 class="section-title">客户维度拆解（Kelly组 / 陈启旦组）</h2>
+
+    <!-- Kelly Group -->
+    <h3 class="sub-title">Kelly 组（刘欣 · 周镔）— 计划640万$，1–7月完成382万$ <span class="badge badge-wn">59.7%</span></h3>
+
+    <h3 class="sub-title" style="border-color:var(--blue);font-size:14px">OSTIN WOC（刘欣）— H1创汇稳步推进 +23.9% ✅</h3>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>月</th><th>26年创汇</th><th>25年同期</th><th>同比</th><th>主力工厂</th></tr></thead>
+        <tbody>
+          <tr><td>1月</td><td>约30万美</td><td>约25万美</td><td class="up">+20%</td><td>绅帅（30.4万元）</td></tr>
+          <tr><td>2月</td><td>约10万美</td><td>—</td><td>—</td><td>宁乐起步</td></tr>
+          <tr><td>3月</td><td>约20万美</td><td>约15万美</td><td class="up">+33%</td><td>宁乐/绅帅</td></tr>
+          <tr><td><strong>Q1</strong></td><td><strong>约60万美</strong></td><td>约40万美</td><td class="up">+50%</td><td>—</td></tr>
+          <tr><td>4月</td><td>约52万美</td><td>—</td><td>—</td><td>宁乐360万元高峰</td></tr>
+          <tr><td>5月</td><td>约43万美</td><td>—</td><td>—</td><td>宁乐+松鸿+恒豪</td></tr>
+          <tr><td>6月</td><td>约9万美</td><td>—</td><td>—</td><td>宁乐60万元尾单</td></tr>
+          <tr><td><strong>Q2</strong></td><td><strong>约104万美</strong></td><td>—</td><td>—</td><td>—</td></tr>
+          <tr><td>7月</td><td>约22万美</td><td>—</td><td>—</td><td>绅帅/宁乐</td></tr>
+          <tr class="total"><td><strong>H1+7月合计</strong></td><td><strong>186万美</strong></td><td>约150万美</td><td class="up" style="color:#7dffc0"><strong>+24%</strong></td><td>宁乐为主力（全年预排891万元）</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="alert-box amber">WOC完成率62%（186/300万$），H2还需114万$。宁乐工厂是核心，需立即确认8–9月秋冬款排期。Marketplace渠道全年为0，Q3须启动小批次方案。</div>
+
+    <h3 class="sub-title" style="border-color:var(--amber);font-size:14px">OSTIN FUNDAY（周镔）— H1节奏强劲，7月断档警报 ⭐</h3>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>月</th><th>26年创汇</th><th>25年同期</th><th>同比</th><th>备注</th></tr></thead>
+        <tbody>
+          <tr><td>1月</td><td>约29万美</td><td>0</td><td>全新季度</td><td>勇发200.9万元（25年底接单）</td></tr>
+          <tr><td>2月</td><td>约11万美</td><td>0</td><td>—</td><td>恒豪小批次</td></tr>
+          <tr><td>3月</td><td>约40万美</td><td>0</td><td>—</td><td>勇发279万元出运</td></tr>
+          <tr><td><strong>Q1</strong></td><td><strong>约80万美</strong></td><td>约13万美</td><td class="up"><strong>+515%</strong></td><td>—</td></tr>
+          <tr><td>4月</td><td>约41万美</td><td>约9万美</td><td class="up">+356%</td><td>勇发289.2万+恒景259.5万</td></tr>
+          <tr><td>5月</td><td>约9万美</td><td>0</td><td>—</td><td>尾单</td></tr>
+          <tr><td>6月</td><td>约14万美</td><td>约5万美</td><td class="up">+180%</td><td>勇发94.6万+恒景28.4万</td></tr>
+          <tr><td><strong>Q2</strong></td><td><strong>约64万美</strong></td><td>约14万美</td><td class="up"><strong>+357%</strong></td><td>—</td></tr>
+          <tr><td>7月</td><td>约28万美</td><td>约13万美</td><td class="up">+115%</td><td>尾单出运</td></tr>
+          <tr class="total"><td><strong>H1+7月合计</strong></td><td><strong>172万美</strong></td><td>约26万美</td><td class="up" style="color:#7dffc0"><strong>+562%</strong></td><td>工厂预排：7月后归零</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="alert-box amber">
+      <div class="alert-title">⚠ FUNDAY：完成率78.2%，H2仅需48万$——但工厂已断档</div>
+      FUNDAY是26部增速最快的品类，但工厂预排显示7月后勇发/恒景FUNDAY产值归零。H2仅需再完成48万$即达全年计划，接单压力不大，<strong>但必须立即重新锁定8–9月工厂档期</strong>，否则出运将断档。
+    </div>
+
+    <h3 class="sub-title" style="border-color:var(--teal);font-size:14px">LAMODA（周镔）— 精品电商，节奏偏慢</h3>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>阶段</th><th>26年创汇</th><th>25年同期</th><th>同比</th><th>特点</th></tr></thead>
+        <tbody>
+          <tr><td>Q1</td><td>约5万美</td><td>约4.6万美</td><td class="up">+9%</td><td>惠乐工厂少量精品单</td></tr>
+          <tr><td>Q2</td><td>约17万美</td><td>约7万美</td><td class="up">+143%</td><td>1–3月订单出运高峰</td></tr>
+          <tr><td>7月</td><td>约2万美</td><td>—</td><td>—</td><td>尾单</td></tr>
+          <tr class="total"><td><strong>H1+7月合计</strong></td><td><strong>24万美</strong></td><td>约20万美</td><td class="up" style="color:#7dffc0">+20%</td><td>完成率48%，节奏偏慢</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="alert-box amber">LAMODA计划50万$，已完成24万（48%），H2还需26万$。精品客户样品标准高，批次小，推进节奏慢。<strong>Q3必须安排客户拜访（上海/线上），推进2–3个核心款大货</strong>。</div>
+
+    <h3 class="sub-title" style="border-color:var(--red);font-size:14px">CRG Men（周镔，新客）— 全年零单，2027年100万$目标的起步</h3>
+    <div class="alert-box red">
+      <div class="alert-title">🔴 CRG Men：截至7月累计收入 0 元</div>
+      内部目标50万$，2027年目标100万$。这是全部门最大未解锁项目。需H2落地首单，建议Q3底线：能否在9月前完成首批打样和样品提交。若无实质进展，50万$目标将全部成为H2缺口，并影响2027年增量测算的可信度。
+    </div>
+
+    <!-- Bella Group -->
+    <h3 class="sub-title">陈启旦 组（陈启旦 · 沈优优）— 计划600万$，1–7月完成509万$ <span class="badge badge-up">84.8%</span> 领先全组</h3>
+
+    <h3 class="sub-title" style="border-color:var(--teal);font-size:14px">OSTIN MOC（陈启旦）— 高速推进 +83% 完成率 ✅✅</h3>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>月</th><th>26年创汇</th><th>25年同期</th><th>同比</th><th>主力工厂</th></tr></thead>
+        <tbody>
+          <tr><td>1月</td><td>约77万美</td><td>约50万美</td><td class="up">+54%</td><td>松鸿219万元</td></tr>
+          <tr><td>2月</td><td>约31万美</td><td>约25万美</td><td class="up">+24%</td><td>松鸿/天籁越南</td></tr>
+          <tr><td>3月</td><td>约33万美</td><td>约32万美</td><td class="up">+3%</td><td>天籁21万+恒豪20万</td></tr>
+          <tr><td><strong>Q1</strong></td><td><strong>约141万美</strong></td><td>约107万美</td><td class="up">+32%</td><td>—</td></tr>
+          <tr><td>4月</td><td>约35万美</td><td>—</td><td>—</td><td>恒豪120万+TCI越南228万</td></tr>
+          <tr><td>5月</td><td>约44万美</td><td>—</td><td>—</td><td>松鸿87万+勇发44.6万</td></tr>
+          <tr><td>6月</td><td>约40万美</td><td>—</td><td>—</td><td>恒豪276.8万峰值</td></tr>
+          <tr><td><strong>Q2</strong></td><td><strong>约119万美</strong></td><td>—</td><td>—</td><td>—</td></tr>
+          <tr><td>7月</td><td>约39万美</td><td>约33万美</td><td class="up">+18%</td><td>松鸿104万+恒豪4.7万</td></tr>
+          <tr class="total"><td><strong>H1+7月合计</strong></td><td><strong>299万美</strong></td><td>约140万美</td><td class="up" style="color:#7dffc0"><strong>+113%</strong></td><td>松鸿/恒豪/TCI三厂并进</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="alert-box teal">
+      <div class="alert-title">✅ MOC完成率83.1%（299/360万$），H2还需61万$，节奏领先</div>
+      MOC是26部创汇最大单项，越南工厂（TCI+天籁）占预排约26%，有效控制了账期155天的工厂选择压力。8月预排产值为零，需立即推进Q4 bonded fleece/sherpa款排产。
+    </div>
+
+    <h3 class="sub-title" style="border-color:var(--teal);font-size:14px">OSTIN KIDS（陈启旦）— 全年目标100%完成 ⭐⭐ 里程碑</h3>
+    <div class="alert-box teal">
+      <div class="alert-title">⭐ OSTIN KIDS：1–7月创汇190万$，已100%完成全年计划190万$</div>
+      这是26部最快达成全年目标的品类，也是全楼同规模部门中的突出成绩。主力工厂：勇发（全年预排514万元）、松鸿（422万元）、恒豪（252万元）三厂并驱。H2出运超额部分将直接贡献超额完成，为2027年200万$目标建立起步信心。
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>阶段</th><th>26年创汇</th><th>计划</th><th>完成率</th><th>主力品类</th></tr></thead>
+        <tbody>
+          <tr><td>Q1</td><td>约17万美</td><td>—</td><td>—</td><td>勇发fleece童装初批</td></tr>
+          <tr><td>Q2（5–6月爆发）</td><td>约131万美</td><td>—</td><td>—</td><td>勇发KIDS 5月93万+6月184万；松鸿/恒豪</td></tr>
+          <tr><td>7月</td><td>约42万美</td><td>—</td><td>—</td><td>绅帅78.8万+松鸿62.6万+勇发10.9万</td></tr>
+          <tr class="total"><td><strong>H1+7月合计</strong></td><td><strong>190万美</strong></td><td>190万美</td><td class="star"><strong>100% ★完成</strong></td><td>fleece拉链衫/带帽衫为主</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="sub-title" style="border-color:var(--purple);font-size:14px">TVOE（沈优优，新客）— 已有初步出运，正式化待推进</h3>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>阶段</th><th>26年创汇</th><th>特点</th></tr></thead>
+        <tbody>
+          <tr><td>4–5月</td><td>约20万美</td><td>维度表已有141万元货运，松鸿工厂出运</td></tr>
+          <tr><td>1–3月 / 6–7月</td><td>0</td><td>正式接单尚未建立</td></tr>
+          <tr class="total"><td><strong>H1+7月合计</strong></td><td><strong>约20万美</strong></td><td>完成率40%（20/50万$），计划内但偏慢</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="alert-box amber">
+      TVOE已有初步出运基础，松鸿工厂共用OSTIN产能成本极低。Q3需将TVOE从"试运行"正式化，建立框架协议，纳入月度KPI跟踪，争取H2再落单30万$以上，为2027年100万$目标奠基。
+    </div>
+  </div>
+</section>
+
+<!-- ══ 04 内部目标下单进度 ════════════════════════════════════════════ -->
+<section id="s04">
+  <div class="container">
+    <div class="section-num">04</div>
+    <h2 class="section-title">内部目标下单进度（万美元，截至1月15日）</h2>
+
+    <div class="prog-list">
+      <div class="prog-item">
+        <div class="prog-header">
+          <span class="prog-label">OSTIN MOC（陈启旦）— 240/360</span>
+          <span class="prog-val" style="color:var(--teal)">66.7% ✅</span>
+        </div>
+        <div class="prog-track"><div class="prog-fill" style="width:66.7%;background:var(--teal)"></div></div>
+      </div>
+      <div class="prog-item">
+        <div class="prog-header">
+          <span class="prog-label">OSTIN KIDS（陈启旦）— 115/190</span>
+          <span class="prog-val" style="color:var(--teal)">60.5%</span>
+        </div>
+        <div class="prog-track"><div class="prog-fill" style="width:60.5%;background:var(--teal)"></div></div>
+      </div>
+      <div class="prog-item">
+        <div class="prog-header">
+          <span class="prog-label">OSTIN WOC（刘欣）— 160/300</span>
+          <span class="prog-val" style="color:var(--blue)">53.3%</span>
+        </div>
+        <div class="prog-track"><div class="prog-fill" style="width:53.3%;background:var(--blue)"></div></div>
+      </div>
+      <div class="prog-item">
+        <div class="prog-header">
+          <span class="prog-label">OSTIN FUNDAY（周镔）— 129/220</span>
+          <span class="prog-val" style="color:var(--amber)">58.6%</span>
+        </div>
+        <div class="prog-track"><div class="prog-fill" style="width:58.6%;background:var(--amber)"></div></div>
+      </div>
+      <div class="prog-item">
+        <div class="prog-header">
+          <span class="prog-label">LAMODA（周镔）— 24/50</span>
+          <span class="prog-val" style="color:var(--amber)">48.0% ⚠</span>
+        </div>
+        <div class="prog-track"><div class="prog-fill" style="width:48%;background:var(--amber)"></div></div>
+      </div>
+      <div class="prog-item">
+        <div class="prog-header">
+          <span class="prog-label">TVOE（沈优优）— 0/50</span>
+          <span class="prog-val" style="color:var(--red)">0% 🔴</span>
+        </div>
+        <div class="prog-track"><div class="prog-fill" style="width:0%;background:var(--red)"></div></div>
+      </div>
+      <div class="prog-item">
+        <div class="prog-header">
+          <span class="prog-label">CRG Men（周镔）— 0/50</span>
+          <span class="prog-val" style="color:var(--red)">0% 🔴</span>
+        </div>
+        <div class="prog-track"><div class="prog-fill" style="width:0%;background:var(--red)"></div></div>
+      </div>
+      <div class="prog-item">
+        <div class="prog-header">
+          <span class="prog-label">Marketplace（刘欣）— 0/20</span>
+          <span class="prog-val" style="color:var(--red)">0% 🔴</span>
+        </div>
+        <div class="prog-track"><div class="prog-fill" style="width:0%;background:var(--red)"></div></div>
+      </div>
+    </div>
+
+    <div style="background:var(--navy);border-radius:8px;padding:14px 18px;margin-top:10px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+      <div style="color:rgba(255,255,255,.6);font-size:13px">合计</div>
+      <div style="font-size:22px;font-weight:800;color:#fff">668 / 1,240 &nbsp;·&nbsp; <span style="color:#ffd166">53.9%</span></div>
+    </div>
+
+    <div class="alert-box blue" style="margin-top:14px">
+      <div class="alert-title">下单进度评估：OSTIN主品牌健康，新客全线待启动</div>
+      OSTIN三条线（MOC 66.7%、WOC 53.3%、KIDS 60.5%）下单节奏均在50%以上，符合H2出运节奏。FUNDAY 58.6%接近目标。<strong>核心预警：TVOE·CRG·Marketplace三条新线合计计划120万$，下单均为0</strong>，这120万$全部集中在H2，需逐一明确落地路径，否则将成全年目标完成率的最终障碍。
+    </div>
+  </div>
+</section>
+
+<!-- ══ 05 H2目标缺口 ════════════════════════════════════════════════ -->
+<section id="s05">
+  <div class="container">
+    <div class="section-num">05</div>
+    <h2 class="section-title">H2目标缺口测算</h2>
+
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kl">2025年H2 创汇实绩</div>
+        <div class="kv">~460万美</div>
+        <div class="ks">8–12月合计（估算）</div>
+      </div>
+      <div class="kpi-card navy">
+        <div class="kl">2026年剩余创汇目标</div>
+        <div class="kv">349万美</div>
+        <div class="ks up" style="color:rgba(255,255,255,.7)">较去年H2 <strong style="color:#7dffc0">少需24%</strong></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kl">H2月均需完成</div>
+        <div class="kv">69.8万美</div>
+        <div class="ks bl">7月实绩122.2万$ 远超月均线</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kl">H2人均目标</div>
+        <div class="kv">30.3万美</div>
+        <div class="ks up">月均约6.1万美/人，低于H1实际</div>
+      </div>
+    </div>
+
+    <div class="summary-box">
+      <strong>注意：</strong>H2目标349万$仅为25年H2实际约460万$的75.9%，从绝对量看完全可实现。但<strong>结构上需关注</strong>——25年H2 OSTIN主品牌贡献大量销售，2026年FUNDAY工厂7月后预排归零，WOC H2还需114万$，MOC还需61万$，新客TVOE/CRG/Marketplace合计还需至少70万$。各项目均需主动推进，不可依赖自然出运。
+    </div>
+
+    <h3 class="sub-title">2025年H2月度参考 vs 2026年8–12月目标估算</h3>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>月份</th><th>25年实际（万美）</th><th>25年人均</th><th>26年目标（估）</th><th>26年目标人均（估）</th><th>主要驱动</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>8月</td><td>约71万美</td><td>6.2万/人</td><td class="wn"><strong>~55万</strong></td><td>~4.8万/人</td><td>OSTIN秋冬fleece首批+FUNDAY补单</td></tr>
+          <tr><td>9月 ⭐ 旺季</td><td>约94万美</td><td>8.2万/人</td><td class="up"><strong>~100万</strong></td><td>~8.7万/人</td><td>MOC/KIDS秋冬重款集中出运</td></tr>
+          <tr><td>10月</td><td>约48万美</td><td>4.2万/人</td><td class="up"><strong>~70万</strong></td><td>~6.1万/人</td><td>sherpa/bonded fleece冲量月</td></tr>
+          <tr><td>11月</td><td>约92万美</td><td>8.0万/人</td><td class="wn"><strong>~75万</strong></td><td>~6.5万/人</td><td>FUNDAY 2027春夏预接+OSTIN秋末</td></tr>
+          <tr><td>12月</td><td>约155万美</td><td>13.5万/人</td><td class="wn"><strong>~49万</strong></td><td>~4.3万/人</td><td>收官冲刺+新客尾单</td></tr>
+          <tr class="total"><td><strong>8–12月合计</strong></td><td><strong>约460万美</strong></td><td>40.1万/人</td><td class="up" style="color:#7dffc0"><strong>~349万</strong></td><td>~30.3万/人</td><td>H2目标仅为去年75.9%</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 06 H2工作方向 ════════════════════════════════════════════════ -->
+<section id="s06">
+  <div class="container">
+    <div class="section-num">06</div>
+    <h2 class="section-title">H2（8–12月）工作方向</h2>
+
+    <div class="h2-grid">
+      <div class="h2-card">
+        <div class="h2-card-hd" style="background:var(--teal)">
+          <div class="h2-card-num">01</div>
+          WOC追单 — 刘欣主导
+        </div>
+        <div class="h2-card-body">
+          <ul>
+            <li>H2还需114万$，宁乐工厂8–9月档期立即确认</li>
+            <li>WOC秋冬款（棉料jersey/fleece mix）向客人推款</li>
+            <li>Marketplace Q3制定小批次快反方案并提交客人</li>
+            <li>9月前完成秋冬款接单确认，目标当季超额完成</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="h2-card">
+        <div class="h2-card-hd" style="background:var(--amber)">
+          <div class="h2-card-num">02</div>
+          FUNDAY档期锁定 — 周镔
+        </div>
+        <div class="h2-card-body">
+          <ul>
+            <li>H2仅需48万$即达全年220万$，接单压力小</li>
+            <li>⚠ <strong>7月底前必须锁定勇发/恒景8–9月档期</strong></li>
+            <li>确认秋冬velours长裤/fleece套装面料采购节奏</li>
+            <li>10月提前接2027年春夏款，复制5–6月节奏</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="h2-card">
+        <div class="h2-card-hd" style="background:var(--blue)">
+          <div class="h2-card-num">03</div>
+          LAMODA拜访 — 周镔
+        </div>
+        <div class="h2-card-body">
+          <ul>
+            <li>H2还需26万$，Q3安排上海/线上客户拜访</li>
+            <li>推进2–3个核心款大货确认（惠乐工厂）</li>
+            <li>严控样品成本，精品订单毛利率目标≥16%</li>
+            <li>全年目标50万$，H2必须完成超过50%</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="h2-card">
+        <div class="h2-card-hd" style="background:var(--teal)">
+          <div class="h2-card-num">04</div>
+          MOC/KIDS秋冬出运 — 陈启旦
+        </div>
+        <div class="h2-card-body">
+          <ul>
+            <li>MOC H2还需61万$；锁定松鸿/恒豪bonded fleece Q4</li>
+            <li>KIDS已100%完成，H2超额为2027年起步</li>
+            <li>越南TCI/天籁继续承接复杂款，控制155天账期风险</li>
+            <li>9月目标：MOC+KIDS合计≥70万$冲量月</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="h2-card">
+        <div class="h2-card-hd" style="background:var(--purple)">
+          <div class="h2-card-num">05</div>
+          TVOE正式化 — 沈优优
+        </div>
+        <div class="h2-card-body">
+          <ul>
+            <li>已有初步出运（约20万$），Q3签订正式框架协议</li>
+            <li>松鸿工厂已可共用OSTIN产能，切换成本极低</li>
+            <li>H2目标落单≥30万$，纳入月度KPI跟踪</li>
+            <li>为2027年100万$目标建立接单历史和工厂验证</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="h2-card">
+        <div class="h2-card-hd" style="background:var(--red)">
+          <div class="h2-card-num">06</div>
+          CRG Men破冰 — 周镔
+        </div>
+        <div class="h2-card-body">
+          <ul>
+            <li>全年零进展，是全部门最大未解锁项目</li>
+            <li>8月：完成供应商锁定+打样方案</li>
+            <li>9月：提交客人第一批样品，建立初步关系</li>
+            <li>Q4：争取首单落地10–20万$</li>
+            <li>若Q3底仍无样品，50万$目标需重新评估</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="sub-title">下半年月度部署要点</h3>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>月份</th><th>核心任务</th><th>关键行动</th><th>目标创汇</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>8月</strong><br><span style="font-size:11px;color:var(--red)">紧急</span></td>
+            <td>FUNDAY+MOC补单锁档<br>TVOE正式化启动</td>
+            <td>周镔锁勇发/恒景8–9月；陈启旦锁松鸿/恒豪Q4；沈优优TVOE签约</td>
+            <td class="wn">~55万$</td>
+          </tr>
+          <tr>
+            <td><strong>9月 ⭐</strong><br><span style="font-size:11px;color:var(--teal)">旺季冲量</span></td>
+            <td>秋冬fleece/sherpa集中出运<br>LAMODA客户拜访<br>CRG首批样品提交</td>
+            <td>MOC/KIDS秋冬重款；刘欣WOC宁乐出运；周镔LAMODA拜访</td>
+            <td class="up">~100万$</td>
+          </tr>
+          <tr>
+            <td><strong>10月</strong><br><span style="font-size:11px;color:var(--amber)">防低谷</span></td>
+            <td>sherpa/bonded fleece冲量<br>CRG首单推进<br>SS27接单启动</td>
+            <td>参考25年10月仅48万$，今年须超越；提前排产防断档</td>
+            <td class="up">~70万$</td>
+          </tr>
+          <tr>
+            <td><strong>11月</strong><br><span style="font-size:11px;color:var(--blue)">布局27年</span></td>
+            <td>FUNDAY 2027春夏预接<br>MOC/KIDS 2027 Q1锁单</td>
+            <td>复制5–6月节奏提前接FUNDAY春夏；陈启旦与松鸿/恒豪提前锁产能</td>
+            <td class="up">~75万$</td>
+          </tr>
+          <tr>
+            <td><strong>12月</strong><br><span style="font-size:11px;color:var(--navy)">年度收官</span></td>
+            <td>全年目标冲刺<br>2027年目标提交</td>
+            <td>确保全年≥1,240万$；两组提交2027年1,440万$拆解方案</td>
+            <td class="wn">~49万$</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 07 风险与综合结论 ════════════════════════════════════════════ -->
+<section id="s07">
+  <div class="container">
+    <div class="section-num">07</div>
+    <h2 class="section-title">风险与综合结论</h2>
+
+    <div class="risk-grid">
+      <div class="risk-block">
+        <h4>⚠️ 核心风险</h4>
+        <div class="risk-item">
+          <strong>风险1：8月工厂断档</strong>
+          工厂预排显示8月各主力工厂（勇发/恒豪/恒景）FUNDAY及MOC产值归零。若7月底前未锁定档期，H2将出现结构性断档，影响约50–80万$的出运兑现。
+        </div>
+        <div class="risk-item">
+          <strong>风险2：新客TVOE/CRG启动缓慢</strong>
+          TVOE+CRG+Marketplace合计计划120万$，目前全部为零接单。若H2无法落地至少60万$，2027年1,440万$的增量来源需根本性重新测算。
+        </div>
+        <div class="risk-item">
+          <strong>风险3：俄罗斯系统性风险</strong>
+          OSTIN客人利率23%、付款账期155天，制约江西/安徽工厂选择。若俄罗斯经济进一步收缩，OSTIN预算存在再次下调风险，届时MOC/KIDS/WOC三线均受影响。
+        </div>
+      </div>
+      <div class="risk-block">
+        <h4>✅ 正向支撑</h4>
+        <div class="pos-item">
+          <strong>亮点1：OSTIN KIDS 100%完成全年目标</strong>
+          190万$在1–7月已全额完成，是部门最快达成全年目标的品类，H2出运为纯超额贡献，建立了2027年200万$目标的可信度。
+        </div>
+        <div class="pos-item">
+          <strong>亮点2：Q2爆发式增长确立结构优势</strong>
+          Q2创汇545万$，同比+196%。5–6月宁乐+恒豪+勇发三厂出运高峰验证了供应链承接能力，H2复制秋冬款节奏在工厂端有历史验证。
+        </div>
+        <div class="pos-item">
+          <strong>亮点3：陈启旦组整体进度领先</strong>
+          陈启旦组1–7月完成509/600万$（84.8%），MOC（83.1%）和KIDS（100%）双线健康，H2实际承压仅61万$（MOC缺口），是全部门最稳健的子单元。
+        </div>
+        <div class="pos-item">
+          <strong>亮点4：FUNDAY H2压力极低</strong>
+          1–7月已完成172/220万$（78.2%），H2仅需48万$，年度计划基本锁定。核心任务从"追赶"转为"确保工厂不断档"。
+        </div>
+      </div>
+    </div>
+
+    <div style="background:var(--navy);border-radius:10px;padding:20px 24px;margin-top:16px;color:#fff">
+      <div style="font-size:13px;color:rgba(255,255,255,.5);margin-bottom:12px;letter-spacing:.06em">综合结论</div>
+      <p style="font-size:14px;line-height:1.8;color:rgba(255,255,255,.85);margin-bottom:10px">
+        <strong style="color:#fff">【整体判断】</strong>上半年超预期（1–7月累计891万$，完成71.9%，领先自然进度13.5pp），H2只需349万$即可完成内部计划，技术上完全可行。但有三个关键变量：
+      </p>
+      <p style="font-size:13.5px;line-height:1.8;color:rgba(255,255,255,.75);margin-bottom:8px">
+        <strong style="color:#ffd166">【变量一：FUNDAY档期】</strong>7月后工厂预排为零，周镔须在7月底前完成勇发/恒景秋冬款档期锁定，否则H2将出现约48万$的出运断档缺口。接单进度已不是问题，工厂产能才是。
+      </p>
+      <p style="font-size:13.5px;line-height:1.8;color:rgba(255,255,255,.75);margin-bottom:8px">
+        <strong style="color:#ffd166">【变量二：新客TVOE/CRG】</strong>TVOE已有出运基础，Q3正式化是关键步骤。CRG全年为零，若Q3底仍无样品提交，2026年50万$和2027年100万$目标均需下修。两者合计影响H2约70–100万$的不确定性。
+      </p>
+      <p style="font-size:13.5px;line-height:1.8;color:rgba(255,255,255,.75)">
+        <strong style="color:#7dffc0">【KIDS超额里程碑】</strong>OSTIN KIDS已100%完成全年目标，是26部2026年最重要的里程碑成就，也是2027年200万$目标最有力的信心背书。陈启旦组整体节奏是全部门的稳定器。
+      </p>
+    </div>
+  </div>
+</section>
+
+<div class="page-footer">
+  数据来源：2026年维度总表（0326版）· 2025年维度总表（1202版）· 内部目标调整表 · 工厂预排表（4.1版）· 订单预警表（26部 03.30版）<br>
+  二十六部 11.5人 · 单位：万元人民币 / 万美元 · Kelly组：刘欣·周镔 ｜ 陈启旦组：陈启旦·沈优优（TVOE）<br>
+  本报告供内部管理决策参考 · 制表 2026.04
+</div>
+
+</body>
+</html>
